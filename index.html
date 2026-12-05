@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deccanforge | Indie Games</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0e1015;
+      color: #f3f4f6;
+      line-height: 1.5;
+      padding: 1.5rem 1rem;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #161922;
+      border: 1px solid #262b38;
+      border-radius: 14px;
+      margin-bottom: 1.5rem;
+    }
+    .logo {
+      width: 64px; height: 64px;
+      margin: 0 auto 0.75rem;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #f97316, #eab308);
+      color: #0e1015;
+      font-weight: 800;
+      font-size: 1.5rem;
+      display: grid;
+      place-items: center;
+    }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
+    .tagline { color: #9ca3af; margin: 0.4rem 0 1.25rem; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+    .btn {
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      background: #222736;
+      color: #fff;
+      border: 1px solid #32394e;
+    }
+    .btn.primary {
+      background: #f97316;
+      color: #0e1015;
+      border: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .card {
+      background: #161922;
+      border: 1px solid #262b38;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .card-body { padding: 1rem; }
+    .card h2 { font-size: 1.1rem; margin-bottom: 0.35rem; }
+    .card p { color: #9ca3af; font-size: 0.88rem; margin-bottom: 0.85rem; }
+    footer { text-align: center; color: #6b7280; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">DF</div>
+      <h1>Deccanforge</h1>
+      <p class="tagline">Forging indie games & interactive worlds.</p>
+      <div class="links">
+        <a class="btn primary" href="https://itch.io" target="_blank" rel="noopener noreferrer">itch.io</a>
+        <a class="btn" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="btn" href="https://x.com" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://placehold.co" alt="Game 1" />
+        <div class="card-body">
+          <h2>Game Title One</h2>
+          <p>Action • Web & PC. Play our first release right in your browser.</p>
+          <a class="btn primary" href="https://itch.io" target="_blank" rel="noopener noreferrer">Play Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://placehold.co" alt="Game 2" />
+        <div class="card-body">
+          <h2>Upcoming Project</h2>
+          <p>In Development. Follow our social channels for devlogs and teasers.</p>
+          <a class="btn" href="https://x.com" target="_blank" rel="noopener noreferrer">Follow Updates</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2026 Deccanforge</footer>
+  </div>
+</body>
+</html>
